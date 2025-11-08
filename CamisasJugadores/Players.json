@@ -1,0 +1,416 @@
+[
+  {
+    "nombre": "LIONEL MESSI",
+    "numero": 10,
+    "pais": "Argentina",
+    "posicion": "Delantero",
+    "equipo": "Inter Miami",
+    "look": "Cabello corto, barba, tatuajes visibles en brazo derecho",
+    "bio": "Campeón del mundo 2022, reconocido por su precisión y creatividad."
+  },
+  {
+    "nombre": "CRISTIANO RONALDO",
+    "numero": 7,
+    "pais": "Portugal",
+    "posicion": "Delantero",
+    "equipo": "Al Nassr",
+    "look": "Cabello corto, sin barba, físico atlético",
+    "bio": "Máximo goleador histórico, ejemplo de disciplina y liderazgo."
+  },
+  {
+    "nombre": "JULIÁN ÁLVAREZ",
+    "numero": 9,
+    "pais": "Argentina",
+    "posicion": "Delantero",
+    "equipo": "Manchester City",
+    "look": "Cabello corto, físico atlético",
+    "bio": "Goleador joven con gran capacidad de presión y definición."
+  },
+  {
+    "nombre": "RODRIGO DE PAUL",
+    "numero": 7,
+    "pais": "Argentina",
+    "posicion": "Centrocampista",
+    "equipo": "Atlético de Madrid",
+    "look": "Cabello corto, físico ágil",
+    "bio": "Jugador versátil con gran visión y llegada al área."
+  },
+  {
+    "nombre": "ENZO FERNÁNDEZ",
+    "numero": 24,
+    "pais": "Argentina",
+    "posicion": "Centrocampista",
+    "equipo": "Benfica",
+    "look": "Cabello corto, físico atlético",
+    "bio": "Gran distribuidor de balón y con capacidad defensiva."
+  },
+  {
+    "nombre": "ANTONIO RUDIGER",
+    "numero": 2,
+    "pais": "Alemania",
+    "posicion": "Defensa",
+    "equipo": "Real Madrid",
+    "look": "Cabello corto, físico robusto",
+    "bio": "Defensa sólido y rápido, experto en anticipación."
+  },
+  {
+    "nombre": "TONI KROOS",
+    "numero": 8,
+    "pais": "Alemania",
+    "posicion": "Centrocampista",
+    "equipo": "Real Madrid",
+    "look": "Cabello corto, sin barba",
+    "bio": "Maestro del pase y la posesión del balón."
+  },
+  {
+    "nombre": "THOMAS MULLER",
+    "numero": 13,
+    "pais": "Alemania",
+    "posicion": "Delantero",
+    "equipo": "Bayern Múnich",
+    "look": "Cabello corto, físico ágil",
+    "bio": "Jugador experimentado con gran inteligencia táctica."
+  },
+  {
+    "nombre": "KAI HAVERTZ",
+    "numero": 29,
+    "pais": "Alemania",
+    "posicion": "Centrocampista",
+    "equipo": "Arsenal",
+    "look": "Cabello rubio, físico ágil",
+    "bio": "Joven talento con visión ofensiva y llegada al gol."
+  },
+  {
+    "nombre": "KARIM BENZEMA",
+    "numero": 9,
+    "pais": "Francia",
+    "posicion": "Delantero",
+    "equipo": "Al-Ittihad",
+    "look": "Cabello corto, barba delgada",
+    "bio": "Goleador histórico con gran capacidad de definición."
+  },
+  {
+    "nombre": "KYLIAN MBAPPÉ",
+    "numero": 7,
+    "pais": "Francia",
+    "posicion": "Delantero",
+    "equipo": "Paris Saint-Germain",
+    "look": "Cabello corto, físico atlético",
+    "bio": "Velocidad, técnica y definición de élite mundial."
+  },
+  {
+    "nombre": "ANTOIN GRIEZMANN",
+    "numero": 17,
+    "pais": "Francia",
+    "posicion": "Delantero",
+    "equipo": "Atletico de Madrid",
+    "look": "Cabello corto, físico ágil",
+    "bio": "Jugador táctico, con gran capacidad de asociación."
+  },
+  {
+    "nombre": "PAUL POGBA",
+    "numero": 6,
+    "pais": "Francia",
+    "posicion": "Centrocampista",
+    "equipo": "Juventus",
+    "look": "Cabello corto, barba fina",
+    "bio": "Centrocampista creativo y potente físicamente."
+  },
+  {
+    "nombre": "PEDRI",
+    "numero": 16,
+    "pais": "España",
+    "posicion": "Centrocampista",
+    "equipo": "FC Barcelona",
+    "look": "Cabello corto, físico ágil",
+    "bio": "Joven talento con visión de juego excepcional."
+  },
+  {
+    "nombre": "GAVI",
+    "numero": 6,
+    "pais": "España",
+    "posicion": "Centrocampista",
+    "equipo": "FC Barcelona",
+    "look": "Cabello corto, físico ágil",
+    "bio": "Joven promesa con gran capacidad de recuperación y pase."
+  },
+  {
+    "nombre": "GERARD PIQUÉ",
+    "numero": 3,
+    "pais": "España",
+    "posicion": "Defensa",
+    "equipo": "Retirado",
+    "look": "Cabello corto, barba",
+    "bio": "Defensa central experimentado con gran capacidad de anticipación."
+  },
+  {
+    "nombre": "SERGIO RAMOS",
+    "numero": 4,
+    "pais": "España",
+    "posicion": "Defensa",
+    "equipo": "Sevilla FC",
+    "look": "Cabello corto, barba prominente",
+    "bio": "Defensa con gran presencia física y liderazgo."
+  },
+  {
+    "nombre": "DAVID DE GEA",
+    "numero": 1,
+    "pais": "España",
+    "posicion": "Portero",
+    "equipo": "Manchester United",
+    "look": "Cabello corto, sin barba",
+    "bio": "Portero ágil con reflejos impresionantes."
+  },
+  {
+    "nombre": "IVAN RAKITIC",
+    "numero": 10,
+    "pais": "Croacia",
+    "posicion": "Centrocampista",
+    "equipo": "Sevilla FC",
+    "look": "Cabello corto, barba",
+    "bio": "Centrocampista con gran visión y capacidad de pase."
+  },
+  {
+    "nombre": "LUKA MODRIC",
+    "numero": 10,
+    "pais": "Croacia",
+    "posicion": "Centrocampista",
+    "equipo": "Real Madrid",
+    "look": "Cabello corto, sin barba",
+    "bio": "Veterano con gran control del juego y creatividad."
+  },
+  {
+    "nombre": "MATEO KOVACIC",
+    "numero": 8,
+    "pais": "Croacia",
+    "posicion": "Centrocampista",
+    "equipo": "Chelsea",
+    "look": "Cabello corto, físico atlético",
+    "bio": "Centrocampista dinámico y técnico."
+  },
+  {
+    "nombre": "IVAN PERISIC",
+    "numero": 14,
+    "pais": "Croacia",
+    "posicion": "Delantero",
+    "equipo": "Tottenham",
+    "look": "Cabello corto, físico atlético",
+    "bio": "Jugador versátil, potente y con gran llegada al área."
+  },
+  {
+    "nombre": "MOHAMED SALAH",
+    "numero": 11,
+    "pais": "Egipto",
+    "posicion": "Delantero",
+    "equipo": "Liverpool",
+    "look": "Cabello rizado, barba fina",
+    "bio": "Velocidad y definición excepcionales en el área."
+  },
+  {
+    "nombre": "SADIO MANÉ",
+    "numero": 10,
+    "pais": "Senegal",
+    "posicion": "Delantero",
+    "equipo": "Al Nassr",
+    "look": "Cabello corto, físico ágil",
+    "bio": "Jugador potente y rápido con gran capacidad ofensiva."
+  },
+  {
+    "nombre": "EDERSON",
+    "numero": 1,
+    "pais": "Brasil",
+    "posicion": "Portero",
+    "equipo": "Manchester City",
+    "look": "Cabello corto, sin barba",
+    "bio": "Portero moderno con gran juego con los pies."
+  },
+  {
+    "nombre": "NEYMAR JR",
+    "numero": 10,
+    "pais": "Brasil",
+    "posicion": "Delantero",
+    "equipo": "Al Hilal",
+    "look": "Cabello teñido, físico ágil",
+    "bio": "Creativo, habilidoso y con gran capacidad goleadora."
+  },
+  {
+    "nombre": "VINICIUS JR",
+    "numero": 20,
+    "pais": "Brasil",
+    "posicion": "Delantero",
+    "equipo": "Real Madrid",
+    "look": "Cabello rizado, físico ágil",
+    "bio": "Velocidad, regate y capacidad de desequilibrio."
+  },
+  {
+    "nombre": "ALISSON BECKER",
+    "numero": 1,
+    "pais": "Brasil",
+    "posicion": "Portero",
+    "equipo": "Liverpool",
+    "look": "Cabello corto, sin barba",
+    "bio": "Portero con gran reflejos y seguridad bajo los palos."
+  },
+  {
+    "nombre": "MARCELO",
+    "numero": 12,
+    "pais": "Brasil",
+    "posicion": "Defensa",
+    "equipo": "Retirado",
+    "look": "Cabello largo, barba",
+    "bio": "Lateral ofensivo con gran creatividad."
+  },
+  {
+    "nombre": "GERARD MORENO",
+    "numero": 7,
+    "pais": "España",
+    "posicion": "Delantero",
+    "equipo": "Villarreal",
+    "look": "Cabello corto, físico ágil",
+    "bio": "Goleador consistente con gran técnica."
+  },
+  {
+    "nombre": "ANSSUMANE FATI",
+    "numero": 22,
+    "pais": "España",
+    "posicion": "Delantero",
+    "equipo": "FC Barcelona",
+    "look": "Cabello corto, físico ágil",
+    "bio": "Joven promesa con velocidad y técnica impresionante."
+  },
+  {
+    "nombre": "RONALD ARAÚJO",
+    "numero": 4,
+    "pais": "Uruguay",
+    "posicion": "Defensa",
+    "equipo": "FC Barcelona",
+    "look": "Cabello corto, físico robusto",
+    "bio": "Defensa central fuerte y rápido, excelente en duelos."
+  },
+  {
+    "nombre": "EDINSON CAVANI",
+    "numero": 21,
+    "pais": "Uruguay",
+    "posicion": "Delantero",
+    "equipo": "Valencia CF",
+    "look": "Cabello corto, barba prominente",
+    "bio": "Veterano goleador con gran olfato de área."
+  },
+  {
+    "nombre": "LUIS SUÁREZ",
+    "numero": 9,
+    "pais": "Uruguay",
+    "posicion": "Delantero",
+    "equipo": "Nacional",
+    "look": "Cabello corto, barba",
+    "bio": "Goleador histórico con gran capacidad de definición."
+  },
+  {
+    "nombre": "DAVID ALABA",
+    "numero": 27,
+    "pais": "Austria",
+    "posicion": "Defensa",
+    "equipo": "Real Madrid",
+    "look": "Cabello corto, físico ágil",
+    "bio": "Versátil, puede jugar de lateral o central con gran técnica."
+  },
+  {
+    "nombre": "MARKO ARNAUTOVIC",
+    "numero": 9,
+    "pais": "Austria",
+    "posicion": "Delantero",
+    "equipo": "Bologna",
+    "look": "Cabello corto, físico robusto",
+    "bio": "Delantero fuerte y con gran presencia física."
+  },
+  {
+    "nombre": "HIRVING LOZANO",
+    "numero": 22,
+    "pais": "México",
+    "posicion": "Delantero",
+    "equipo": "Napoli",
+    "look": "Cabello corto, físico ágil",
+    "bio": "Jugador rápido, con regate y llegada al área."
+  },
+  {
+    "nombre": "RAÚL JIMÉNEZ",
+    "numero": 9,
+    "pais": "México",
+    "posicion": "Delantero",
+    "equipo": "Wolverhampton",
+    "look": "Cabello corto, barba espesa",
+    "bio": "Goleador con gran capacidad de cabeceo y presión."
+  },
+  {
+    "nombre": "SANTIAGO GIMÉNEZ",
+    "numero": 10,
+    "pais": "México",
+    "posicion": "Delantero",
+    "equipo": "Feyenoord",
+    "look": "Cabello corto, físico robusto",
+    "bio": "Promesa mexicana con gran instinto goleador."
+  },
+  {
+    "nombre": "LORENZO INSIGNE",
+    "numero": 24,
+    "pais": "Italia",
+    "posicion": "Delantero",
+    "equipo": "Toronto FC",
+    "look": "Cabello corto, físico ágil",
+    "bio": "Extremo creativo con gran capacidad de definición."
+  },
+  {
+    "nombre": "FEDERICO CHIESA",
+    "numero": 7,
+    "pais": "Italia",
+    "posicion": "Delantero",
+    "equipo": "Juventus",
+    "look": "Cabello corto, físico ágil",
+    "bio": "Jugador rápido, técnico y con capacidad goleadora."
+  },
+  {
+    "nombre": "GIORGIO CHIELLINI",
+    "numero": 3,
+    "pais": "Italia",
+    "posicion": "Defensa",
+    "equipo": "Retirado",
+    "look": "Cabello corto, físico robusto",
+    "bio": "Defensa central histórico, líder y sólido en el juego aéreo."
+  },
+  {
+    "nombre": "FABIÁN RUÍZ",
+    "numero": 8,
+    "pais": "España",
+    "posicion": "Centrocampista",
+    "equipo": "Paris Saint-Germain",
+    "look": "Cabello corto, físico ágil",
+    "bio": "Centrocampista creativo con buena visión y manejo del balón."
+  },
+  {
+    "nombre": "TRIPPIER",
+    "numero": 2,
+    "pais": "Inglaterra",
+    "posicion": "Defensa",
+    "equipo": "Newcastle",
+    "look": "Cabello corto, físico ágil",
+    "bio": "Lateral derecho con gran capacidad ofensiva y técnica de centro."
+  },
+  {
+    "nombre": "HARRY KANE",
+    "numero": 9,
+    "pais": "Inglaterra",
+    "posicion": "Delantero",
+    "equipo": "Bayern Múnich",
+    "look": "Cabello corto, físico robusto",
+    "bio": "Goleador histórico con gran capacidad de definición y juego aéreo."
+  },
+  {
+    "nombre": "JACK GREALISH",
+    "numero": 10,
+    "pais": "Inglaterra",
+    "posicion": "Centrocampista",
+    "equipo": "Manchester City",
+    "look": "Cabello corto, físico ágil",
+    "bio": "Jugador creativo con gran capacidad de dribbling y pase."
+  }
+]

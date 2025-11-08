@@ -6,14 +6,71 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		57A224F02E9B4892001701E6 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 57A224EF2E9B4892001701E6 /* Foundation.framework */; };
+		57A224F22E9B48B6001701E6 /* FoundationModels.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 57A224F12E9B48B6001701E6 /* FoundationModels.framework */; };
+		57B2C0172E9B664B003973A9 /* RealityKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 57B2C0162E9B664B003973A9 /* RealityKit.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		57233B422E8F7C27006F858C /* Login.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Login.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5703455A2E976BCB0076365C /* Login.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Login.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		57A224EF2E9B4892001701E6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		57A224F12E9B48B6001701E6 /* FoundationModels.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FoundationModels.framework; path = System/Library/Frameworks/FoundationModels.framework; sourceTree = SDKROOT; };
+		57B2C0162E9B664B003973A9 /* RealityKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = RealityKit.framework; path = System/Library/Frameworks/RealityKit.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F836D7BD2E98FDB800790C7C /* Exceptions for "Login" folder in "Login" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 57233B412E8F7C26006F858C /* Login */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		017899252EBC2EA7002D8FEC /* Chat */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		5703454D2E96FAB70076365C /* AlertaMujer */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AlertaMujer;
+			sourceTree = "<group>";
+		};
 		57233B442E8F7C27006F858C /* Login */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F836D7BD2E98FDB800790C7C /* Exceptions for "Login" folder in "Login" target */,
+			);
 			path = Login;
+			sourceTree = "<group>";
+		};
+		57AB3BDE2E9B7BA50099887A /* MapaDemo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MapaDemo;
+			sourceTree = "<group>";
+		};
+		57AB3C1B2E9B86A00099887A /* Tarjeta */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Tarjeta;
+			sourceTree = "<group>";
+		};
+		57AB3C3C2E9B91E60099887A /* CamisasJugadores */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CamisasJugadores;
+			sourceTree = "<group>";
+		};
+		57AB3C5B2E9B93F10099887A /* Estadio */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Estadio;
+			sourceTree = "<group>";
+		};
+		F836D7BE2E98FFFC00790C7C /* Fonts */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Fonts;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +80,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				57B2C0172E9B664B003973A9 /* RealityKit.framework in Frameworks */,
+				57A224F22E9B48B6001701E6 /* FoundationModels.framework in Frameworks */,
+				57A224F02E9B4892001701E6 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,17 +92,27 @@
 		57233B392E8F7C26006F858C = {
 			isa = PBXGroup;
 			children = (
+				017899252EBC2EA7002D8FEC /* Chat */,
+				57AB3C5B2E9B93F10099887A /* Estadio */,
+				57AB3C3C2E9B91E60099887A /* CamisasJugadores */,
+				57AB3C1B2E9B86A00099887A /* Tarjeta */,
+				57AB3BDE2E9B7BA50099887A /* MapaDemo */,
+				F836D7BE2E98FFFC00790C7C /* Fonts */,
+				5703454D2E96FAB70076365C /* AlertaMujer */,
 				57233B442E8F7C27006F858C /* Login */,
-				57233B432E8F7C27006F858C /* Products */,
+				5703455A2E976BCB0076365C /* Login.app */,
+				57A224EE2E9B4892001701E6 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
-		57233B432E8F7C27006F858C /* Products */ = {
+		57A224EE2E9B4892001701E6 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				57233B422E8F7C27006F858C /* Login.app */,
+				57B2C0162E9B664B003973A9 /* RealityKit.framework */,
+				57A224F12E9B48B6001701E6 /* FoundationModels.framework */,
+				57A224EF2E9B4892001701E6 /* Foundation.framework */,
 			);
-			name = Products;
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -61,13 +131,20 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
+				017899252EBC2EA7002D8FEC /* Chat */,
+				5703454D2E96FAB70076365C /* AlertaMujer */,
 				57233B442E8F7C27006F858C /* Login */,
+				57AB3BDE2E9B7BA50099887A /* MapaDemo */,
+				57AB3C1B2E9B86A00099887A /* Tarjeta */,
+				57AB3C3C2E9B91E60099887A /* CamisasJugadores */,
+				57AB3C5B2E9B93F10099887A /* Estadio */,
+				F836D7BE2E98FFFC00790C7C /* Fonts */,
 			);
 			name = Login;
 			packageProductDependencies = (
 			);
 			productName = Login;
-			productReference = 57233B422E8F7C27006F858C /* Login.app */;
+			productReference = 5703455A2E976BCB0076365C /* Login.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -95,7 +172,7 @@
 			mainGroup = 57233B392E8F7C26006F858C;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 57233B432E8F7C27006F858C /* Products */;
+			productRefGroup = 57233B392E8F7C26006F858C;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -249,22 +326,35 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UZFB9HUFMV;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Login/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Se requiere tu ubicación incluso en segundo plano para emergencias.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "Se requiere acceso continuo a la ubicación para enviar alertas en caso de emergencia.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Necesito acceder a tu ubicación para enviarla en caso de emergencia.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Se utiliza el micrófono para reproducir sonidos de emergencia.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = Login.Login;
+				PRODUCT_BUNDLE_IDENTIFIER = Loginee.Login;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -280,22 +370,35 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UZFB9HUFMV;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Login/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Se requiere tu ubicación incluso en segundo plano para emergencias.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "Se requiere acceso continuo a la ubicación para enviar alertas en caso de emergencia.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Necesito acceder a tu ubicación para enviarla en caso de emergencia.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Se utiliza el micrófono para reproducir sonidos de emergencia.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = Login.Login;
+				PRODUCT_BUNDLE_IDENTIFIER = Loginee.Login;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
